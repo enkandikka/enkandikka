@@ -12,7 +12,7 @@
       <img width="149" height="200" alt="Untitled99_20261130171448" src="https://github.com/user-attachments/assets/17f27e0e-c37d-449e-bb5b-d04ac26140ff" />
     </td>
     <td valign="middle">
-@juminotown 's marble hornets w/ @TellThatMick
+@juminotown 's marble hornets w/ @tellthatmick
     </td>
   </tr>
 </table>
