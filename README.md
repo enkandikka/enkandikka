@@ -22,3 +22,5 @@
 <img width="664" height="226" alt="Image" src="https://github.com/user-attachments/assets/41b58e08-dfad-4b9c-be5e-c8688cd73bfd" />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=723F07&width=435&lines=so+why+don't+you%3F)](https://git.io/typing-svg)
+
+[![Hits](https://hits.sh/github.com/enkandikka.svg?label=cowpokes&extraCount=9567&color=6d97b1&labelColor=796656)](https://hits.sh/github.com/enkandikka/)
